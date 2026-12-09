@@ -62,3 +62,5 @@ target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+# graphify 代码图谱产物（生成物，不入库）
+graphify-out/
